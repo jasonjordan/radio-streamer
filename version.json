@@ -1,1 +1,1 @@
-{"notes":"New boot sequence. The radio checks for new firmware on boot and installs it automatically.","sha256":"5dfded4efacea207a17591c9b7fc3ea7cf99ef5e565f558fb64bc04e3a381efd","url":"https://github.com/jasonjordan/radio-streamer/releases/download/v0.3.13/radio-streamer-prototype-0.3.13.app.bin","version":"0.3.13"}
+{"notes":"Fix noisy album art colours.","sha256":"627dff06761e8c761884eec14313f5313cd5fdd08a05f999b8f9736db3b55e21","url":"https://github.com/jasonjordan/radio-streamer/releases/download/v0.3.14/radio-streamer-prototype-0.3.14.app.bin","version":"0.3.14"}
